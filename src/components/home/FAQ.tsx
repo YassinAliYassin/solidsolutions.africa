@@ -29,7 +29,7 @@ const FAQS = [
   },
   {
     q: "How do I reach you?",
-    a: "Email info@solidsolutions.africa or use the form on this page. We are in Harare, Zimbabwe, and typically reply within a working day. Telegram is @solidsolutionsafrica. The GitHub account is github.com/YassinAliYassin.",
+    a: "Email info@solidsolutions.africa or use the form on this page. We are in Harare, Zimbabwe, and typically reply within a working day.",
   },
   {
     q: "Do you build hardware?",
