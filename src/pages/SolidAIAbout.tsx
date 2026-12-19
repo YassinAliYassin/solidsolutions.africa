@@ -182,8 +182,6 @@ export default function SolidAIAbout() {
           <div className="flex gap-8 text-sm font-medium text-slate-500">
             <a href="/" className="hover:text-white transition-colors">Home</a>
             <a href="/solid-llm" className="hover:text-white transition-colors">SolidAI</a>
-            <a href="https://t.me/solidsolutionsafrica" className="hover:text-white transition-colors">Telegram</a>
-            <a href="https://github.com/YassinAliYassin" className="hover:text-white transition-colors">GitHub</a>
           </div>
           <p className="text-slate-600 text-sm">© {new Date().getFullYear()} Solid Solutions. Practical AI, cloud, and web systems.</p>
         </div>

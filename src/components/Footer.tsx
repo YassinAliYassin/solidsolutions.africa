@@ -61,8 +61,6 @@ export default function Footer({ setActiveModal }: FooterProps) {
             <a href="/documentation" title="Documentation" className="flex items-center gap-2 hover:text-charcoal transition-colors"><Globe size={18} aria-hidden="true" /> Docs</a>
             <a href="/beta" title="Developer Beta" className="flex items-center gap-2 hover:text-charcoal transition-colors"><Code size={18} aria-hidden="true" /> Beta</a>
             <a href="/solid-llm" title="SolidAI" className="flex items-center gap-2 hover:text-charcoal transition-colors"><Network size={18} aria-hidden="true" /> SolidAI</a>
-            <a href="https://t.me/solidsolutionsafrica" className="hover:text-charcoal transition-colors">Telegram</a>
-            <a href="https://github.com/YassinAliYassin" className="hover:text-charcoal transition-colors">GitHub</a>
           </div>
         </div>
       </div>
